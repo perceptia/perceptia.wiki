@@ -1,3 +1,16 @@
+## 0.3.0
+
+Codename: `sirius`  
+Release date: 2017-05-06
+
+* Implement displaying background image
+* Implement reading configuration from file
+* Implement floating surfaces and general corrections and enhancements in framing
+* Add configuration for key maps
+* Implement initial version of compositor strategist
+* Implement process spawning
+* Introduce Exhibitor unit tests
+
 ## 0.2.0
 
 Codename: `toliman`  
