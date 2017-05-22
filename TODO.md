@@ -3,13 +3,11 @@
 Things to do in near future:
 
  * do all TODOs and FIXMEs from code
- * keymaps configuration
  * panels/docks
  * more Wayland functionality
-   - draging surfaces
+   - dragging surfaces
    - drag and drop
    - resizing frame on client demand
-   - subsurfaces
 
 # Ideas
 
