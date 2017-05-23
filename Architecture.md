@@ -6,7 +6,7 @@ Threading - `dharma`
 
 For thread management and inter-thread communication `perceptia` uses its home-grown framework - `dharma`. Its aim is to abstract threading in simple and configurable way.
 
-`dharma` introduces term of _module_. _Module_ is peace of code running in one thread (_event loop_). Communication between _modules_ is done via _signals_ to which _modules_ can subscribe.
+`dharma` introduces term of _module_. _Module_ is peace of code running in one thread (_event loop_). Many _modules_ may share the same thread. Communication between _modules_ is done via _signals_ to which _modules_ can subscribe.
 
 This approach allows to write _modules_ code like in simple one threaded application and ensures modularization and scalability by introducing clear interface between _modules_. It will become more clear in example below. 
 
