@@ -1,3 +1,12 @@
+## 0.4.0 (not released)
+
+Codename: `procyon`  
+
+* Support for client hardware acceleration (`mesa` or `skylane` only)
+* Improve GL rendering perpermance
+* Implement simple dock
+* Basic copy-pasting (does not work in GTK and Qt)
+
 ## 0.3.0
 
 Codename: `sirius`  
