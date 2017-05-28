@@ -1,6 +1,7 @@
-## 0.4.0 (not released)
+## 0.4.0
 
 Codename: `procyon`  
+Release date: 2017-05-28
 
 * Support for client hardware acceleration (`mesa` or `skylane` only)
 * Improve GL rendering perpermance
