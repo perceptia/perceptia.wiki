@@ -1,3 +1,14 @@
+## 0.5.0
+
+Codename: `altair`  
+Release date: 2017-06-10
+
+* Extract functionality common to surface compositors to separate crates and publish on crates.io
+* Show workspaces and clock in panels
+* Resizing floating frames with keyboard
+* Hot-plugging input devices
+* Surface dragging
+
 ## 0.4.0
 
 Codename: `procyon`  
